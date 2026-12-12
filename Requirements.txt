@@ -1,0 +1,5 @@
+streamlet 
+yfinance
+pandas 
+numpy
+scikit-learn
